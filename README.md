@@ -1,6 +1,25 @@
 # Implementation of Random Forest Algorithm for Weather Prediction
+## AIM:
+To write a program to predict daily temperature , PM2.5 pollution level and Energy based on environmental sensor data using Random Forest Algorithm.
 
+## Problem Statement and Dataset
 
+The main objective of this project is to implement the Random Forest Algorithm for weather prediction. The dataset contains weather details such as temperature, humidity, and wind speed. Using these input features, the model predicts whether rain will occur or not. The Random Forest model is trained using the dataset and used to make accurate weather predictions
+
+## Equipments Required:
+1. Hardware – PCs
+2. Anaconda – Python 3.7 Installation / Jupyter notebook
+
+## Algorithm
+1. Import the required libraries and create the weather dataset.
+
+2. Select the input features and target variable from the dataset.
+
+3. Create the Random Forest Classifier model.
+
+4. Train the model using the given weather data.
+
+5. Predict the weather result and display the prediction output.
 ## Program:
 ```
 /*
